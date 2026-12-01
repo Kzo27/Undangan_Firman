@@ -86,7 +86,7 @@ export const invitation = {
         icon: `${SPRITE}#gg-art-cincin`,
         name: 'Akad Nikah',
         time: '08:00 · Selesai',
-        date: 'Sabtu, 15 Desember 2025',
+        date: 'Sabtu, 5 Desember 2026',
         place: 'Rumah Mempelai Wanita',
         address: 'Kayu Agung',
         // mapLink: 'https://www.google.com/maps/search/?api=1&query=' +
@@ -97,7 +97,7 @@ export const invitation = {
         icon: `${SPRITE}#gg-art-pendopo`,
         name: 'Resepsi',
         time: '09:00 · Selesai',
-        date: 'Sabtu, 15 Desember 2025',
+        date: 'Sabtu, 5 Desember 2026',
         place: 'Rumah Mempelai Wanita',
         address: 'Kayu Agung',
         // mapLink: 'https://www.google.com/maps/search/?api=1&query=' +
