@@ -44,7 +44,7 @@ export const invitation = {
 
   wedding: {
     heroKicker: 'The Wedding of',
-    heroPhoto: `${MEDIA}/8cfcec70-8032-490f-9b61-72387c6151f.jpg`,
+    heroPhoto: `/foto/IMG-20261201-WA0001.jpg`,
     // Untuk countdown — format ISO (tanggal resepsi/akad)
     date: '2026-12-05T08:00:00+07:00',
     display: 'Sabtu, 5 Desember 2026',
