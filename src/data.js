@@ -89,6 +89,7 @@ export const invitation = {
         date: 'Sabtu, 5 Desember 2026',
         place: 'Rumah Mempelai Wanita',
         address: 'Kayu Agung',
+        mapLink: 'https://maps.app.goo.gl/ye2kpp81Z6kVKKUq8',
         // mapLink: 'https://www.google.com/maps/search/?api=1&query=' +
         //   encodeURIComponent('Masjid Al-Ikhlas Jl. Merdeka No. 123, Kotanagaya Pusat'),
       },
