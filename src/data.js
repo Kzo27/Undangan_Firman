@@ -100,8 +100,7 @@ export const invitation = {
         date: 'Sabtu, 5 Desember 2026',
         place: 'Rumah Mempelai Wanita',
         address: 'Kayu Agung',
-        // mapLink: 'https://www.google.com/maps/search/?api=1&query=' +
-        //   encodeURIComponent('Grand Ballroom Hotel Jl. Sudirman No. 456, Kotanagaya Selatan'),
+         mapLink: 'https://maps.app.goo.gl/ye2kpp81Z6kVKKUq8',
       },
     ],
   },
