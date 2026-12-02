@@ -153,7 +153,7 @@ export const invitation = {
   footer: {
     message: 'Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.',
     creditAdorn: 'Undangan digital oleh', // kosongkan untuk tidak menampilkan
-    creditLink: 'https://github.com/Kzo27',
+    creditLink: 'https://wa.me/6285343927739',
     creditLinkText: 'KenzzCode',
   },
 
